@@ -1,0 +1,67 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This mixer is already configured",
+      "already_in_progress": "This mixer is already being set up",
+      "not_supported": "This device is not a supported mixer",
+      "reconfigure_successful": "The mixer was updated",
+      "wrong_device": "This host belongs to a different mixer"
+    },
+    "error": {
+      "cannot_connect": "Cannot connect. Check the host, and that the Open Interface is enabled in the web interface of the mixer.",
+      "not_supported": "The device at this host did not respond like a supported mixer"
+    },
+    "flow_title": "{name}",
+    "step": {
+      "reconfigure": {
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "The IP address or hostname of the mixer."
+        },
+        "description": "Change how Home Assistant reaches this mixer."
+      },
+      "user": {
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "The IP address or hostname of the mixer, such as the name on the label on its back followed by .local."
+        },
+        "description": "First enable the Open Interface in the web interface of the mixer."
+      },
+      "zeroconf_confirm": {
+        "description": "Do you want to add {name} to Home Assistant? First enable the Open Interface in the web interface of the mixer.",
+        "title": "Mixer found"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Cannot communicate with the mixer: {error}"
+    },
+    "command_failed": {
+      "message": "The mixer did not carry out the command: {error}"
+    }
+  },
+  "options": {
+    "error": {
+      "range_too_small": "The level at 100% must be at least {minimum_range} dB above the lowest level"
+    },
+    "step": {
+      "init": {
+        "data": {
+          "max_level": "Level at 100%",
+          "min_level": "Lowest level"
+        },
+        "data_description": {
+          "max_level": "The zone level at 100% volume. Values above 0 dB boost the signal.",
+          "min_level": "The zone level just above 0% volume. At 0%, the zone is set to -100 dB."
+        },
+        "description": "Choose which zone levels the volume of the media players covers. This applies to all zones of the mixer.",
+        "title": "Volume range"
+      }
+    }
+  }
+}
